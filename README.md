@@ -1,16 +1,32 @@
-## Hi there 👋
+# Tom Davies
 
-<!--
-**tom-arthur-davies/tom-arthur-davies** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Scientist with a background in Mathematics and Data Science & Artificial Intelligence.
 
-Here are some ideas to get you started:
+My technical interests lie at the intersection of mathematical modelling, scientific computing, quantitative research and machine learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Research and development interests
+
+- Statistical and mathematical modelling
+- Stochastic simulation and Monte Carlo methods
+- Time-series forecasting
+- Machine learning and artificial intelligence
+- High-performance numerical computing
+- Reproducible quantitative research
+- Open-source scientific software
+
+## Technical background
+
+Python · SQL · R · Git
+
+## Education
+
+- MSc Data Science & Artificial Intelligence — Distinction
+- BSc Mathematics — Upper Second-Class Honours
+
+## Publications
+
+[Balancing complexity and performance in forecasting models: insights from CHAPS volume predictions](https://bankunderground.co.uk/2025/04/24/balancing-complexity-and-performance-in-forecasting-models-insights-from-chaps-volume-predictions/)
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/tomarthurdavies)
